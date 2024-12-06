@@ -1,1 +1,3 @@
-Welcome to the assigment-1 wiki!
+- [Project Idea](Project Idea)
+- [Project Architecture](Project Architecture)
+- [Home](Home)
