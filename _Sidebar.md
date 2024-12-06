@@ -1,3 +1,0 @@
-- [Project Idea](Project Idea)
-- [Project Architecture](Project Architecture)
-- [Home](Home)
