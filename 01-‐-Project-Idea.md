@@ -1,4 +1,4 @@
-# Project Idea
+Project Idea
 
 The **Storage Control App** was created to address the common challenges of warehouse inventory management. Modern warehouses require precise product tracking, an intuitive interface for adding and updating data, and tools for analysis and process automation. This project offers a functional and straightforward solution for managing product and order data.
 
