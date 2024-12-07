@@ -1,6 +1,6 @@
 ## Table of Contents
 
-1. [Project Idea](01 - Project Idea)
+1. [01 ‐ Project Idea](01 - Project Idea)
 2. [Project Architecture](02 - Project Architecture)
 3. [Menu](03 - Menu)
 4. [Explanation of Functions](04 - Explanation of Functions)
