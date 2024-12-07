@@ -41,8 +41,6 @@ The **Storage Control App** provides a clear and structured menu interface, maki
        ║   21) Save orders                ║
        ║   22) Save products              ║
        ╚══════════════════════════════════╝
-```plaintext
-
 ## Explanation of Menu Options
 
 ### **Product Management**
