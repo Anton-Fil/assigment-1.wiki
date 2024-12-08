@@ -5,42 +5,46 @@ The **Storage Control App** provides a clear and structured menu interface, maki
 ## Main Menu Design
 
 ```plaintext
-       ╔══════════════════════════════════╗
-       ║                                  ║
-       ║     Storage control app MENU     ║
-       ║                                  ║
-       ╟──────────────────────────────────╢
-       ║   1) Add product                 ║
-       ║   2) List product                ║
-       ║   3) Delete product              ║
-       ║   4) Update product              ║
-       ║   5) Sort product                ║
-       ║   6) List product by criterion   ║
-       ║   7) Check is product in stock   ║
-       ║      (no order product) by name  ║
-       ║                                  ║
-       ║   8) Add order                   ║
-       ║   9) List orders                 ║
-       ║   10) Delete order               ║
-       ║   11) Update order               ║
-       ║   12) Sort order                 ║
-       ║   13) Change order status        ║
-       ║   14) List orders by criterion   ║
-       ║                                  ║
-       ║   15) Add product to order       ║
-       ║       (only for active orders)   ║
-       ║   16) List product by order      ║
-       ║   17) Delete product from order  ║
-       ║       (only for active orders)   ║
-       ║   18) Show sum of product price  ║
-       ║       by order                   ║
-       ╟──────────────────────────────────╢
-       ║   Save and load area             ║
-       ║   19) Load orders                ║
-       ║   20) Load products              ║
-       ║   21) Save orders                ║
-       ║   22) Save products              ║
-       ╚══════════════════════════════════╝
+        ╔══════════════════════════════════╗
+        ║                                  ║
+        ║     Storage control app MENU     ║
+        ║                                  ║
+        ╟──────────────────────────────────╢
+        ║   1)Add product                  ║
+        ║   2)List product                 ║
+        ║   3)Delete product               ║
+        ║   4)upd product                  ║
+        ║   5)sort product                 ║
+        ║   6)list product by criterion    ║
+        ║   7)Check is product in stock    ║
+        ║    (no order product)by name     ║
+        ║                                  ║
+        ║   8)Add order                    ║
+        ║   9)list Orders                  ║
+        ║   10)Delete order                ║
+        ║   11)Update order                ║
+        ║   12)Sort order                  ║
+        ║   13)Change Order status         ║
+        ║   14)List orders by criterion    ║
+        ║                                  ║
+        ║   15)add product to order        ║
+        ║   (only for active orders)       ║
+        ║   16)list product by order       ║
+        ║   17)Delete product from order   ║
+        ║   (only for active orders)       ║
+        ║   18)Show sum of product price   ║
+        ║      by order                    ║
+        ╟──────────────────────────────────╢
+        ║   Save and load aria             ║
+        ║   19) load orders (Uploading     ║
+        ║    orders is allowed before      ║
+        ║    placing the first order )     ║       
+        ║   20) load products (Uploading   ║
+        ║    product is allowed before     ║
+        ║    placing the first product )   ║   
+        ║   21) save orders                ║
+        ║   22) save products              ║
+        ╚══════════════════════════════════╝
  ```
 ## Explanation of Menu Options
 
